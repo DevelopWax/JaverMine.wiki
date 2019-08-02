@@ -1,0 +1,1 @@
+Jump to pages on the JaverMine wiki !
